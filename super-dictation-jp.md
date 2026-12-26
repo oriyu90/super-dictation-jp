@@ -17,7 +17,7 @@ wrangler pages deploy web --project-name sd-jp --branch main
 
 - GitHub 連携ではなく手動デプロイ運用。コードを変えたら上記コマンドを実行する。
 - Cloudflare API トークンを使う場合は `CLOUDFLARE_API_TOKEN` を環境変数で渡す(リポジトリに書かない)。
-- `studio-rizi.pages.dev/projects/super-dictation-jp/` に紹介サイトがある。アプリ本体のURL変更時は紹介サイト側のリンク・canonical も同じ作業で直す。
+- `yukiorita.pages.dev/projects/super-dictation-jp/` に紹介サイトがある。アプリ本体のURL変更時は紹介サイト側のリンク・canonical も同じ作業で直す。
 
 ## 次回バージョンアップ時に更新すべき箇所
 

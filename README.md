@@ -60,7 +60,7 @@ wrangler pages deploy web --project-name sd-jp --branch main
 ## Author
 
 - **Yuki_Orita** (折田悠希)
-- 公式サイト: https://studio-rizi.pages.dev/
+- 公式サイト: https://yukiorita.pages.dev/
 - GitHub: https://github.com/oriyu90
 
 ## License
